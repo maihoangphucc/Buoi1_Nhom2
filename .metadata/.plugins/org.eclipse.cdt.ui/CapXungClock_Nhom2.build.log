@@ -1,0 +1,23 @@
+08:39:52 **** Incremental Build of configuration Debug for project CapXungClock_Nhom2 ****
+make -j12 all 
+arm-none-eabi-gcc -mcpu=cortex-m4 -g -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32f401retx.d" -MT"Startup/startup_stm32f401retx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Startup/startup_stm32f401retx.o" "../Startup/startup_stm32f401retx.s"
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/syscalls.o"
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/sysmem.o"
+arm-none-eabi-gcc -o "CapXungClock_Nhom2.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\ST\Buoi1_Nhom2\CapXungClock_Nhom2\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="CapXungClock_Nhom2.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: CapXungClock_Nhom2.elf
+ 
+arm-none-eabi-size  CapXungClock_Nhom2.elf 
+arm-none-eabi-objdump -h -S CapXungClock_Nhom2.elf  > "CapXungClock_Nhom2.list"
+arm-none-eabi-objcopy  -O binary CapXungClock_Nhom2.elf  "CapXungClock_Nhom2.bin"
+   text	   data	    bss	    dec	    hex	filename
+    784	      0	   1568	   2352	    930	CapXungClock_Nhom2.elf
+Finished building: default.size.stdout
+ 
+Finished building: CapXungClock_Nhom2.list
+Finished building: CapXungClock_Nhom2.bin
+ 
+ 
+
+08:39:53 Build Finished. 0 errors, 0 warnings. (took 448ms)
+

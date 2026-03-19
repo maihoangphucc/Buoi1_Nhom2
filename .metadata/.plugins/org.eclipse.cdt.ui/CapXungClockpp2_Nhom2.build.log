@@ -1,0 +1,10 @@
+09:13:07 **** Incremental Build of configuration Debug for project CapXungClockpp2_Nhom2 ****
+make -j12 all 
+arm-none-eabi-size  CapXungClockpp2_Nhom2.elf 
+   text	   data	    bss	    dec	    hex	filename
+    828	      0	   1568	   2396	    95c	CapXungClockpp2_Nhom2.elf
+Finished building: default.size.stdout
+ 
+
+09:13:07 Build Finished. 0 errors, 0 warnings. (took 148ms)
+

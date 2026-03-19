@@ -1,0 +1,119 @@
+09:03:48 **** Incremental Build of configuration Debug for project CapXungClockpp2_Nhom2 ****
+make -j12 all 
+arm-none-eabi-size  CapXungClockpp2_Nhom2.elf 
+   text	   data	    bss	    dec	    hex	filename
+    828	      0	   1568	   2396	    95c	CapXungClockpp2_Nhom2.elf
+Finished building: default.size.stdout
+ 
+09:11:01 **** Incremental Build of configuration Debug for project CapXungClockpp2_Nhom2 ****
+make -j12 all 
+arm-none-eabi-size  CapXungClockpp2_Nhom2.elf 
+   text	   data	    bss	    dec	    hex	filename
+    828	      0	   1568	   2396	    95c	CapXungClockpp2_Nhom2.elf
+Finished building: default.size.stdout
+ 
+09:11:57 **** Incremental Build of configuration Debug for project CapXungClockpp2_Nhom2 ****
+make -j12 all 
+arm-none-eabi-size  CapXungClockpp2_Nhom2.elf 
+   text	   data	    bss	    dec	    hex	filename
+    828	      0	   1568	   2396	    95c	CapXungClockpp2_Nhom2.elf
+Finished building: default.size.stdout
+ 
+09:13:07 **** Incremental Build of configuration Debug for project CapXungClockpp2_Nhom2 ****
+make -j12 all 
+arm-none-eabi-size  CapXungClockpp2_Nhom2.elf 
+   text	   data	    bss	    dec	    hex	filename
+    828	      0	   1568	   2396	    95c	CapXungClockpp2_Nhom2.elf
+Finished building: default.size.stdout
+ 
+09:23:54 **** Building Selected Files of configuration Debug for project ProjectDauTien_Nhom2 ****
+Info: Internal Builder is used for build
+arm-none-eabi-gcc "..\\Src\\main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Drivers\\CMSIS\\Include" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Drivers\\STM32F401RE_StdPeriph_Driver\\inc" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Middle\\button" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Middle\\buzzer" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Middle\\led" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\lib_stm" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Middle\\rtos" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Middle\\sensor" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Middle\\serial" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Middle\\ucglib" "-ID:\\Study\\laptrinhnhung\\SDK_1.0.3_NUCLEO-F401RE\\shared\\Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src\\main.o" 
+..\Src\main.c: In function 'main':
+..\Src\main.c:9:5: warning: implicit declaration of function 'SystemCoreClockUpdate' [-Wimplicit-function-declaration]
+    9 |     SystemCoreClockUpdate();   // cập nhật clock
+      |     ^~~~~~~~~~~~~~~~~~~~~
+09:24:35 **** Incremental Build of configuration Debug for project ProjectDauTien_Nhom2 ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/lib_stm" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:9:5: warning: implicit declaration of function 'SystemCoreClockUpdate' [-Wimplicit-function-declaration]
+    9 |     SystemCoreClockUpdate();   // cập nhật clock
+      |     ^~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "ProjectDauTien_Nhom2.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\ST\Buoi1_Nhom2\ProjectDauTien_Nhom2\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ProjectDauTien_Nhom2.map" -Wl,--gc-sections -static -L"D:\Study\laptrinhnhung\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: ProjectDauTien_Nhom2.elf
+ 
+arm-none-eabi-size  ProjectDauTien_Nhom2.elf 
+arm-none-eabi-objdump -h -S ProjectDauTien_Nhom2.elf  > "ProjectDauTien_Nhom2.list"
+arm-none-eabi-objcopy  -O binary ProjectDauTien_Nhom2.elf  "ProjectDauTien_Nhom2.bin"
+   text	   data	    bss	    dec	    hex	filename
+  15348	     40	   6264	  21652	   5494	ProjectDauTien_Nhom2.elf
+Finished building: default.size.stdout
+ 
+Finished building: ProjectDauTien_Nhom2.bin
+ 
+Finished building: ProjectDauTien_Nhom2.list
+ 
+09:25:28 **** Incremental Build of configuration Debug for project ProjectDauTien_Nhom2 ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/lib_stm" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:9:5: warning: implicit declaration of function 'SystemCoreClockUpdate' [-Wimplicit-function-declaration]
+    9 |     SystemCoreClockUpdate();   // cập nhật clock
+      |     ^~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "ProjectDauTien_Nhom2.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\ST\Buoi1_Nhom2\ProjectDauTien_Nhom2\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ProjectDauTien_Nhom2.map" -Wl,--gc-sections -static -L"D:\Study\laptrinhnhung\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: ProjectDauTien_Nhom2.elf
+ 
+arm-none-eabi-size  ProjectDauTien_Nhom2.elf 
+arm-none-eabi-objdump -h -S ProjectDauTien_Nhom2.elf  > "ProjectDauTien_Nhom2.list"
+arm-none-eabi-objcopy  -O binary ProjectDauTien_Nhom2.elf  "ProjectDauTien_Nhom2.bin"
+   text	   data	    bss	    dec	    hex	filename
+  15348	     40	   6264	  21652	   5494	ProjectDauTien_Nhom2.elf
+Finished building: default.size.stdout
+ 
+Finished building: ProjectDauTien_Nhom2.bin
+ 
+Finished building: ProjectDauTien_Nhom2.list
+ 
+09:25:57 **** Incremental Build of configuration Debug for project ProjectDauTien_Nhom2 ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/lib_stm" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:9:5: warning: implicit declaration of function 'SystemCoreClockUpdate' [-Wimplicit-function-declaration]
+    9 |     SystemCoreClockUpdate();   // cập nhật clock
+      |     ^~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "ProjectDauTien_Nhom2.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\ST\Buoi1_Nhom2\ProjectDauTien_Nhom2\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ProjectDauTien_Nhom2.map" -Wl,--gc-sections -static -L"D:\Study\laptrinhnhung\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: ProjectDauTien_Nhom2.elf
+ 
+arm-none-eabi-size  ProjectDauTien_Nhom2.elf 
+arm-none-eabi-objdump -h -S ProjectDauTien_Nhom2.elf  > "ProjectDauTien_Nhom2.list"
+arm-none-eabi-objcopy  -O binary ProjectDauTien_Nhom2.elf  "ProjectDauTien_Nhom2.bin"
+   text	   data	    bss	    dec	    hex	filename
+  15348	     40	   6264	  21652	   5494	ProjectDauTien_Nhom2.elf
+Finished building: default.size.stdout
+ 
+Finished building: ProjectDauTien_Nhom2.bin
+ 
+Finished building: ProjectDauTien_Nhom2.list
+ 
+09:26:33 **** Incremental Build of configuration Debug for project ProjectDauTien_Nhom2 ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/lib_stm" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"D:/Study/laptrinhnhung/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:9:5: warning: implicit declaration of function 'SystemCoreClockUpdate' [-Wimplicit-function-declaration]
+    9 |     SystemCoreClockUpdate();   // cập nhật clock
+      |     ^~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "ProjectDauTien_Nhom2.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\ST\Buoi1_Nhom2\ProjectDauTien_Nhom2\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ProjectDauTien_Nhom2.map" -Wl,--gc-sections -static -L"D:\Study\laptrinhnhung\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: ProjectDauTien_Nhom2.elf
+ 
+arm-none-eabi-size  ProjectDauTien_Nhom2.elf 
+arm-none-eabi-objdump -h -S ProjectDauTien_Nhom2.elf  > "ProjectDauTien_Nhom2.list"
+arm-none-eabi-objcopy  -O binary ProjectDauTien_Nhom2.elf  "ProjectDauTien_Nhom2.bin"
+   text	   data	    bss	    dec	    hex	filename
+  15348	     40	   6264	  21652	   5494	ProjectDauTien_Nhom2.elf
+Finished building: default.size.stdout
+ 
+Finished building: ProjectDauTien_Nhom2.bin
+ 
+Finished building: ProjectDauTien_Nhom2.list
+ 

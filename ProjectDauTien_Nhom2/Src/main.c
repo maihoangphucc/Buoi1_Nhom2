@@ -15,8 +15,8 @@ int main(void)
 
     // Cấu hình font và màu sắc
     ucg_SetFont(&ucg, ucg_font_7x13_tf);
-    ucg_SetColor(&ucg, 0, 255, 204, 255); // màu chữ trắng
-    ucg_SetColor(&ucg, 1, 0, 0, 0);       // background đen
+    ucg_SetColor(&ucg, 0, 255, 204, 255); 
+    ucg_SetColor(&ucg, 1, 0, 0, 0);       
 
     // Xoay màn hình
     ucg_SetRotate180(&ucg);
